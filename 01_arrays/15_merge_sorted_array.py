@@ -39,10 +39,7 @@
 # n = 1
 # Output: nums1 = [1]
 
-nums1 = [4, 5, 6, 0, 0, 0]
-m = 3
-nums2 = [1, 2, 3]
-n = 3
+
 
 def merge(nums1, m, nums2, n):
 
@@ -64,6 +61,7 @@ def merge(nums1, m, nums2, n):
     while p2 >= 0:
         nums1[write] = nums2[p2]
         p2-=1
+        write-=1
 
     return nums1
 
@@ -137,3 +135,9 @@ nums2 = [1]
 n = 1
 print(f"Merge Array: {merge(nums1, m, nums2, n)}")
 # Expected nums1: [1, 2]
+
+nums1 = [4, 5, 6, 0, 0, 0]
+m = 3
+nums2 = [1, 2, 3]
+n = 3
+print(f"Merge Array: {merge(nums1,m,nums2,n)}")
